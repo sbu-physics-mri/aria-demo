@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style"
+              content="black-translucent">
+		<meta
+          name="viewport"
+          content="width=device-width,initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <meta name="author" content="Alexander Drysdale">
+
+
+		<title>ARIA - Automated RIsk Assessments for MRI</title>
+
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<link rel="stylesheet" href="dist/theme/black.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section>
+                  <h1>ARIA</h1>
+                  <h3>Automated RIsk Assessments for MRI<h3>
+                </section>
+
+                <!-- aria gen -->
+                <section>
+                  <section>
+                    <pre><code class="hljs.shell" data-trim data-noescape>
+                        # Generate B.I.R. compliant risk assessments in 30s
+                        aria gen PATH_TO_EXPORTED_RESULTS
+                    </code></pre>
+                  </section>
+                  <section>
+                    <pre><code data-trim data-noescape>
+                        01_acoustic_noise_The_Shire_2025.docx
+                        02_cryogens_The_Shire_2025.docx
+                        03_domestic_staff_The_Shire_2025.docx
+                        04_heating_The_Shire_2025.docx
+                        05_fire_The_Shire_2025.docx
+                        06_projectiles_The_Shire_2025.docx
+                        07_pregnancy_The_Shire_2025.docx
+                        08_contrast_agents_The_Shire_2025.docx
+                        09_transient_sensory_effects_The_Shire_2025.docx
+                        10_peripheral_nerve_stimulation_The_Shire_2025.docx
+                        11_cardiac_arrest_The_Shire_2025.docx
+                        12_implants_The_Shire_2025.docx
+                        13_occupational_exposure_to_EM_fields_The_Shire_2025.docx
+                        14_chemicals_The_Shire_2025.docx
+                        15_door_The_Shire_2025.docx
+                    </code></pre>
+                  </section>
+                  <section>
+                    <p> Background information is loaded from a template </p>
+                    <a>
+                    <img src="overview.png">
+                    </a>
+                  </section>
+                  <section>
+                    <p> Control measures are generated from what the respondent has "ticked" on the online form</p>
+                    <a>
+                    <img src="control_measures.png">
+                    </a>
+                  </section>
+                  <section>
+                    <p> Risk reduction options are generated from what the respondent has NOT "ticked" on the online form</p>
+                    <a>
+                    <img src="risk_reduction.png">
+                    </a>
+                  </section>
+                  <section>
+                    <p> Actions are generated from what the respondent has NOT "ticked" on the online form</p>
+                    <a>
+                    <img src="agreed_actions.png">
+                    </a>
+                  </section>
+                </section>
+
+                <!-- aria sum -->
+                <section>
+                  <section>
+                    <pre><code class="hljs.shell" data-trim data-noescape>
+                        # Create a summary document from the risk assessments
+                        aria sum PATH_TO_GENERATED_RISK_ASSESSMENT_DIRECTORY
+                    </code></pre>
+                  </section>
+                  <section>
+                    <p>Produces a cover letter for the site.</p>
+                    <a>
+                    <img src="summary_overview.png">
+                    </a>
+                  </section>
+                  <section>
+                    <p>Gathers control measures from all of the completed risk assessments</p>
+                    <a>
+                    <img src="summary_control_measurements.png">
+                    </a>
+                  </section>
+                </section>
+			</div>
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="plugin/notes/notes.js"></script>
+		<script src="plugin/markdown/markdown.js"></script>
+		<script src="plugin/highlight/highlight.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+			});
+		</script>
+	</body>
+</html>
